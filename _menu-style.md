@@ -1,0 +1,3 @@
+We discussed the option at install / config to have an option for "All Text" or "All Icon" Top Menus. Since these config variables are handled in the core.
+
+Having all Icons up top would be a cool option, and having all text would be better for the a11y project. Currently, "Settings" was changed manually from the "gear icon" and "Help" was added manually next to the "?". Both done via Menus Manager.
