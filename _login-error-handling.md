@@ -18,7 +18,7 @@ This is fixed for the project via [Issue #23](https://github.com/modxcms/a11y/is
 
 ###Core Solution
 
-A core solution would be to send back the `$error_message` placeholder along with a `$form_error` placeholder. This would eliminate the need to use `Ext.state.manager` to record which form was submitted.
+A core solution would be to send back the `$error_message` placeholder along with a `$form_error` placeholder, this would be done on `manager/controllers/default/security/login.class.php`. This would eliminate the need to use `Ext.state.manager` to record which form was submitted.
 
 It essentially would not effect anything else since it's just a new placeholder. 
 
