@@ -14,6 +14,8 @@ This is a problem b/c:
 
 This is fixed for the project via [Issue #23](https://github.com/modxcms/a11y/issues/23)
 
+This is fixed for the core via [PR #12794](https://github.com/modxcms/revolution/pull/12794)
+
 ---
 
 ###Core Solution
