@@ -2,6 +2,7 @@ From the loading of the page, tabbing goes in this order.
 
 > If you are on the Edit Page: It starts at Page Title and goes through the form inputs to the Save menu bar
 
+
 > If you are on the Home Page: It starts at the Left Bar, through the trees to the Search bar, to the Nav bar, to the widgets
 
 ---
