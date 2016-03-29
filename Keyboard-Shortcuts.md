@@ -13,3 +13,7 @@ clear cache
 ##Ctrl + F6
 
 quick focus between the Navbar, Content Area, and Leftbar
+
+##Ctrl + S
+
+save resource
